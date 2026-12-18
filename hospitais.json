@@ -1,0 +1,958 @@
+{
+ "hospitais": [
+  {
+   "n": "Hospital Santa Marcelina",
+   "c": "São Paulo (Itaquera)",
+   "v": 27,
+   "a": 0,
+   "f": 108,
+   "q": 456,
+   "cut": 61,
+   "top": 80,
+   "pid": "ChIJ0Q_I7YNlzpQRp36zk1PKU6o",
+   "ck": "São Paulo",
+   "lab": "Itaquera",
+   "leitos": 704,
+   "ln": "cerca de 700; 111 de UTI",
+   "porte": "Grande terciário",
+   "perf": "Maior hospital da Zona Leste, filantrópico, 80% SUS. Considerado uma das melhores residências de Clínica Médica do SUS-SP, costuma ter as vagas esgotadas primeiro no leilão. Volume muito alto de casos e procedimentos, residentes perto de especialistas de várias áreas, com formação também teórica e acadêmica. Oferece programa de moradia para residentes. Fica em Itaquera, longe do centro.",
+   "src": [
+    {
+     "t": "Medway – 4 mais concorridos em CM",
+     "u": "https://www.medway.com.br/conteudos/os-3-hospitais-mais-concorridos-para-fazer-residencia-em-clinica-medica-no-sus-sp/"
+    },
+    {
+     "t": "BIS/SES-SP (704 leitos)",
+     "u": "https://periodicos.saude.sp.gov.br/bis/article/download/39975/37673/44740"
+    }
+   ],
+   "i": 0,
+   "lat": -23.5543,
+   "lon": -46.461246,
+   "sim": 93.0
+  },
+  {
+   "n": "FAMECA – Hospital Padre Albino",
+   "c": "Catanduva",
+   "v": 24,
+   "a": 0,
+   "f": 67,
+   "q": 272,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJN3nA3GYevJQRzbpzdBF0lOc",
+   "ck": "Catanduva",
+   "lab": "Catanduva",
+   "leitos": 350,
+   "ln": "Padre Albino (~200) + Emílio Carlos (~140)",
+   "porte": "Hospital-escola (interior)",
+   "perf": "Programa da faculdade de medicina de Catanduva, em dois hospitais-escola: Padre Albino (70 a 80% SUS, cerca de 100 mil atendimentos/ano no PS) e Emílio Carlos (100% SUS, forte em ambulatório de especialidades). Perfil de hospital universitário do interior, com alunos de graduação junto.",
+   "src": [
+    {
+     "t": "Medway – Unifipa",
+     "u": "https://www.medway.com.br/conteudos/residencia-no-centro-universitario-padre-albino-unifipa-pelo-sus-sp/"
+    }
+   ],
+   "i": 1,
+   "lat": -21.141,
+   "lon": -48.975858,
+   "sim": 89.0
+  },
+  {
+   "n": "Hospital Heliópolis",
+   "c": "São Paulo (Sacomã)",
+   "v": 20,
+   "a": 0,
+   "f": 25,
+   "q": 353,
+   "cut": 61,
+   "top": null,
+   "pid": "ChIJy-cV4IBbzpQRi38jYymcyJ4",
+   "ck": "São Paulo",
+   "lab": "Sacomã",
+   "leitos": 330,
+   "ln": "40 deles de Clínica Médica",
+   "porte": "Grande terciário",
+   "perf": "Hospital estadual com mais de 50 anos, referência em oncologia. PS com cerca de 12 mil atendimentos/mês, atende muito o Grande ABC. Fontes de cursinho destacam que o residente precisa dominar emergência e faz muitos procedimentos: perfil bem prático.",
+   "src": [
+    {
+     "t": "Medway – Heliópolis",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-heliopolis-pelo-sus-sp/"
+    }
+   ],
+   "i": 2,
+   "lat": -23.6083,
+   "lon": -46.593514,
+   "sim": 90.0
+  },
+  {
+   "n": "Hospital Ipiranga",
+   "c": "São Paulo (Ipiranga)",
+   "v": 20,
+   "a": 0,
+   "f": 39,
+   "q": 411,
+   "cut": 61,
+   "top": null,
+   "pid": "ChIJ_8ZwzOBbzpQR8YracGCM83M",
+   "ck": "São Paulo",
+   "lab": "Ipiranga",
+   "leitos": 116,
+   "ln": "número citado por cursinho; parece baixo, confirme",
+   "porte": "Geral (capital)",
+   "perf": "Hospital estadual tradicional da Zona Sul. Citado entre os mais disputados de Clínica Médica, com grande fluxo de casos clínicos. Tem rodízio de residentes para cobrir feriados e fins de semana nas enfermarias.",
+   "src": [
+    {
+     "t": "Medway – Ipiranga",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-ipiranga-pelo-sus-sp/"
+    }
+   ],
+   "i": 3,
+   "lat": -23.5843,
+   "lon": -46.61159,
+   "sim": 91.0
+  },
+  {
+   "n": "Conjunto Hospitalar do Mandaqui",
+   "c": "São Paulo (Santana)",
+   "v": 18,
+   "a": 0,
+   "f": 28,
+   "q": 326,
+   "cut": 62,
+   "top": null,
+   "pid": "ChIJ12j8PC72zpQRhHeUN6L4JIY",
+   "ck": "São Paulo",
+   "lab": "Santana",
+   "leitos": 450,
+   "ln": "desde a reforma de 2012",
+   "porte": "Grande terciário",
+   "perf": "Hospital estadual da Zona Norte com mais de 80 anos, nascido como hospital de tuberculose. Um dos maiores hospitais gerais da região, com grande volume clínico e referência em politrauma. Parte dos leitos (UTI, enfermarias e retaguarda do PS) é gerida pela Fundação do ABC.",
+   "src": [
+    {
+     "t": "Medway – Mandaqui",
+     "u": "https://www.medway.com.br/conteudos/residencia-no-hospital-mandaqui-pelo-sus-sp/"
+    },
+    {
+     "t": "ABC do ABC – FUABC no Mandaqui",
+     "u": "https://abcdoabc.com.br/fundacao-do-abc-amplia-atuacao-no-conjunto-hospitalar-do-mandaqui-na-capital/"
+    }
+   ],
+   "i": 4,
+   "lat": -23.4846,
+   "lon": -46.630424,
+   "sim": 89.0
+  },
+  {
+   "n": "Hospital Estadual de Bauru",
+   "c": "Bauru",
+   "v": 11,
+   "a": 0,
+   "f": 26,
+   "q": 229,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJ_UrjzZJdv5QR8lRMcAEqZTM",
+   "ck": "Bauru",
+   "lab": "Bauru",
+   "leitos": 330,
+   "ln": "~280 de internação + 50 de UTI",
+   "porte": "Grande (interior)",
+   "perf": "Hospital estadual gerido pela FAMESP (ligada à Unesp de Botucatu), com queimados, oncologia e UTIs. Carga de 60 h/semana com plantões.",
+   "src": [
+    {
+     "t": "Medway – Bauru",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-estadual-de-bauru-famesp-pelo-sus-sp/"
+    }
+   ],
+   "i": 5,
+   "lat": -22.3386,
+   "lon": -49.028138,
+   "sim": 87.0
+  },
+  {
+   "n": "Santa Casa de Franca",
+   "c": "Franca",
+   "v": 10,
+   "a": 0,
+   "f": 29,
+   "q": 229,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJAfJyRyWmsJQRM2tFukr4oJU",
+   "ck": "Franca",
+   "lab": "Franca",
+   "leitos": 400,
+   "ln": "",
+   "porte": "Grande (interior)",
+   "perf": "Único hospital terciário do SUS na região de Franca (22 municípios, ~700 mil habitantes). Forte em oncologia e cardiologia, com hospital do coração próprio. Pressão constante por leitos na região.",
+   "src": [
+    {
+     "t": "Medway – Franca",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-na-santa-casa-de-franca-pelo-sus-sp/"
+    }
+   ],
+   "i": 6,
+   "lat": -20.5379,
+   "lon": -47.398814,
+   "sim": 89.0
+  },
+  {
+   "n": "UNISA – Universidade Santo Amaro",
+   "c": "São Paulo (zona sul)",
+   "v": 10,
+   "a": 1,
+   "f": 11,
+   "q": 224,
+   "cut": null,
+   "top": null,
+   "pid": null,
+   "ck": "São Paulo",
+   "lab": "Zona sul",
+   "leitos": null,
+   "ln": "",
+   "porte": "Universidade (capital)",
+   "perf": "Programa da Universidade Santo Amaro, com prática no Hospital Geral do Grajaú, na Zona Sul. No passado, a CNRM já fechou três programas da Unisa e colocou outros em diligência; vale perguntar a residentes como está hoje.",
+   "src": [
+    {
+     "t": "CFM – CNRM fecha programas na Unisa",
+     "u": "https://portal.cfm.org.br/noticias/cnrm-fecha-tres-programas-de-residencia-medica-na-unisa/"
+    }
+   ],
+   "i": 7,
+   "lat": -23.7291,
+   "lon": -46.69093,
+   "sim": 88.0
+  },
+  {
+   "n": "Hospital Guilherme Álvaro",
+   "c": "Santos",
+   "v": 9,
+   "a": 0,
+   "f": 16,
+   "q": 202,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJR3zRw6gDzpQRfYYHsZqUBU4",
+   "ck": "Santos",
+   "lab": "Santos",
+   "leitos": null,
+   "ln": "tem 40 de UTI adulto + 10 de UTI cardiológica",
+   "porte": "Geral (litoral)",
+   "perf": "Hospital estadual de Santos, geral e auxiliar de ensino, com ambulatórios de várias especialidades. Número total de leitos não encontrado.",
+   "src": [
+    {
+     "t": "Medway – Guilherme Álvaro",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-guilherme-alvaro-santos-pelo-sus-sp-tudo-que-voce-precisa-saber/"
+    }
+   ],
+   "i": 8,
+   "lat": -23.9632,
+   "lon": -46.319561,
+   "sim": 89.0
+  },
+  {
+   "n": "Santa Casa de Barretos",
+   "c": "Barretos",
+   "v": 8,
+   "a": 0,
+   "f": 15,
+   "q": 238,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJEU-3hDyFu5QRBxu4rY2rk7E",
+   "ck": "Barretos",
+   "lab": "Barretos",
+   "leitos": null,
+   "ln": "",
+   "porte": "Grande (interior)",
+   "perf": "Referência para 18 cidades, cerca de 12 mil atendimentos/mês em 40 especialidades. Ensino organizado por um centro próprio (CIFEP). Leitos totais não encontrados.",
+   "src": [
+    {
+     "t": "Medway – Barretos",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-na-santa-casa-de-misericordia-de-barretos-pelo-sus-sp/"
+    }
+   ],
+   "i": 9,
+   "lat": -20.5593,
+   "lon": -48.57375,
+   "sim": 88.0
+  },
+  {
+   "n": "BP – Beneficência Portuguesa de São Paulo",
+   "c": "São Paulo (Bela Vista)",
+   "v": 6,
+   "a": 0,
+   "f": 243,
+   "q": 468,
+   "cut": 62,
+   "top": null,
+   "pid": "ChIJm8frzaJZzpQRP95nOljVIg8",
+   "ck": "São Paulo",
+   "lab": "Bela Vista",
+   "leitos": 1000,
+   "ln": "mais de 1.000; 198 de UTI",
+   "porte": "Grande terciário (privado/SUS)",
+   "perf": "Um dos maiores complexos hospitalares privados do país, com cerca de 60% da capacidade para o SUS. Alta complexidade, referência em transplantes, mais de 50 especialidades. É de longe a 1ª opção mais procurada no ranking deste ano.",
+   "src": [
+    {
+     "t": "Medway – BP",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-beneficencia-portuguesa-de-sao-paulo-pelo-sus-sp-historia-numeros-e-estrutura/"
+    }
+   ],
+   "i": 10,
+   "lat": -23.5676,
+   "lon": -46.641789,
+   "sim": 97.0
+  },
+  {
+   "n": "Complexo Hospitalar Padre Bento",
+   "c": "Guarulhos",
+   "v": 6,
+   "a": 0,
+   "f": 8,
+   "q": 187,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJE23cjHP1zpQRYQvu24mzZpM",
+   "ck": "Guarulhos",
+   "lab": "Guarulhos",
+   "leitos": 160,
+   "ln": "clínicos e cirúrgicos; 9 de UTI",
+   "porte": "Médio (Grande SP)",
+   "perf": "Hospital estadual de Guarulhos, com origem em hanseníase e tuberculose. Mais conhecido pela Dermatologia e Oftalmologia do que pela Clínica Médica.",
+   "src": [
+    {
+     "t": "Medway – Padre Bento",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-complexo-hospitalar-padre-bento-guarulhos-pelo-sus-sp/"
+    }
+   ],
+   "i": 11,
+   "lat": -23.4659,
+   "lon": -46.550219,
+   "sim": 90.0
+  },
+  {
+   "n": "Hospital Geral de Carapicuíba",
+   "c": "Carapicuíba",
+   "v": 6,
+   "a": 0,
+   "f": 3,
+   "q": 173,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJQ8Vt_9MBz5QR6WCaRzCFd_s",
+   "ck": "Carapicuíba",
+   "lab": "Carapicuíba",
+   "leitos": 241,
+   "ln": "20 de UTI adulto",
+   "porte": "Médio (Grande SP)",
+   "perf": "Hospital estadual de média complexidade. A residência se divide entre enfermaria, PS e ambulatório, com tutores acompanhando de perto e prova de desempenho no R1 e no R2.",
+   "src": [
+    {
+     "t": "Medway – Carapicuíba",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-geral-de-carapicuiba-pelo-sus-sp/"
+    },
+    {
+     "t": "Prefeitura de Carapicuíba",
+     "u": "https://www.carapicuiba.sp.gov.br/entidade/impressao?id=8"
+    }
+   ],
+   "i": 12,
+   "lat": -23.5341,
+   "lon": -46.83045,
+   "sim": 86.0
+  },
+  {
+   "n": "Hospital Municipal Antônio Giglio",
+   "c": "Osasco",
+   "v": 6,
+   "a": 0,
+   "f": 7,
+   "q": 167,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJtaPM0Q__zpQRVlJG5M-aAPw",
+   "ck": "Osasco",
+   "lab": "Osasco",
+   "leitos": null,
+   "ln": "",
+   "porte": "Municipal (Grande SP)",
+   "perf": "Principal hospital municipal de Osasco, recebe SAMU e regulação. A prefeitura trocou a organização social que o geria depois de problemas no atendimento. Leitos não encontrados.",
+   "src": [
+    {
+     "t": "Gazeta SP – troca de OSS",
+     "u": "https://www.gazetasp.com.br/cotidiano/prefeitura-afasta-organizacao-de-hospital/"
+    }
+   ],
+   "i": 13,
+   "lat": -23.5323,
+   "lon": -46.777304,
+   "sim": 77.0
+  },
+  {
+   "n": "Hospital Regional de Osasco",
+   "c": "Osasco",
+   "v": 6,
+   "a": 0,
+   "f": 4,
+   "q": 177,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJE7I1qGD_zpQR7NaHLRybzeY",
+   "ck": "Osasco",
+   "lab": "Osasco",
+   "leitos": 212,
+   "ln": "dado de 2014, 177 deles do SUS; inclui 40 de UTI adulto",
+   "porte": "Regional (Grande SP)",
+   "perf": "Hospital estadual Dr. Vivaldo Martins Simões, referência para a região oeste, com UTI, hemodinâmica e endoscopia por convênios.",
+   "src": [
+    {
+     "t": "CEJAM – relatório do Regional de Osasco",
+     "u": "https://adm.cejam.org.br/storage/transparencias_docs/97e89220-2dc6-11f1-bcb0-c7a4abc52d8c.pdf"
+    },
+    {
+     "t": "Alesp, requerimento de informação nº 97/2014 (212 leitos)",
+     "u": "https://www.al.sp.gov.br/spl/2014/04/Propositura/1199849_50139859_Propositura.doc"
+    }
+   ],
+   "i": 14,
+   "lat": -23.5248,
+   "lon": -46.771892,
+   "sim": 86.0
+  },
+  {
+   "n": "Anhembi Morumbi/ISAM – São José dos Campos",
+   "c": "São José dos Campos",
+   "v": 6,
+   "a": 1,
+   "f": 10,
+   "q": 204,
+   "cut": null,
+   "top": null,
+   "pid": null,
+   "ck": "São José dos Campos",
+   "lab": "S. J. dos Campos",
+   "leitos": null,
+   "ln": "programa em rede",
+   "porte": "Universidade (rede)",
+   "perf": "Programa da Universidade Anhembi Morumbi (privada) no campus de São José dos Campos, também com Pediatria e Medicina de Família. O hospital onde a prática acontece não está claro nas fontes: pergunte antes de escolher.",
+   "src": [
+    {
+     "t": "Portal Hospitais Brasil",
+     "u": "https://portalhospitaisbrasil.com.br/anhembi-morumbi-abre-inscricoes-para-residencia-medica-em-sao-jose-dos-campos-e-piracicaba/"
+    }
+   ],
+   "i": 15,
+   "lat": -23.205,
+   "lon": -45.88996,
+   "sim": 86.0
+  },
+  {
+   "n": "Hospital das Clínicas Luzia de Pinho Melo",
+   "c": "Mogi das Cruzes",
+   "v": 5,
+   "a": 0,
+   "f": 4,
+   "q": 168,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJheMeuD7YzZQRSwtGgJd4R20",
+   "ck": "Mogi das Cruzes",
+   "lab": "Mogi das Cruzes",
+   "leitos": 263,
+   "ln": "dado de 2023; 3 UTIs",
+   "porte": "Regional terciário (Grande SP)",
+   "perf": "Hospital estadual 100% SUS, referência para 11 cidades do Alto Tietê (~2,5 milhões de pessoas) em neurocirurgia, vascular, ortopedia e oncologia. Gerido pela SPDM.",
+   "src": [
+    {
+     "t": "Medway – Luzia de Pinho Melo",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-das-clinicas-luzia-de-pinho-melo-pelo-sus-sp/"
+    },
+    {
+     "t": "SPDM, relatório anual 2023 (263 leitos)",
+     "u": "https://hclpm.spdmafiliadas.org.br/wp-content/uploads/sites/25/2025/03/2023-Relatorio-Anual-de-Atividades.pdf"
+    }
+   ],
+   "i": 16,
+   "lat": -23.5104,
+   "lon": -46.194869,
+   "sim": 86.0
+  },
+  {
+   "n": "Santa Casa de Jahu",
+   "c": "Jaú",
+   "v": 5,
+   "a": 0,
+   "f": 7,
+   "q": 179,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJs9rN6gGouJQRR5OX7Kyna_s",
+   "ck": "Jaú",
+   "lab": "Jaú",
+   "leitos": 300,
+   "ln": "aproximado (registro de 2023); 40 de UTI adulto e 18 neonatais",
+   "porte": "Médio (interior)",
+   "perf": "Hospital filantrópico de referência para a região de Jaú. Atas do conselho municipal registram dificuldade financeira e rompimento do convênio de urgência com a prefeitura em 2023.",
+   "src": [
+    {
+     "t": "Prefeitura de Jaú – ata CMS 2023",
+     "u": "https://www.jau.sp.gov.br/uploads/cms/2023/0310.pdf"
+    },
+    {
+     "t": "Prefeitura de Jaú, registro do conselho municipal de saúde 2023 (cerca de 300 leitos)",
+     "u": "https://www.jau.sp.gov.br/uploads/cms/2023/0310.pdf"
+    }
+   ],
+   "i": 17,
+   "lat": -22.2917,
+   "lon": -48.562168,
+   "sim": 86.0
+  },
+  {
+   "n": "Santa Casa de Santos",
+   "c": "Santos",
+   "v": 5,
+   "a": 0,
+   "f": 27,
+   "q": 252,
+   "cut": 63,
+   "top": 77,
+   "pid": "ChIJIWr6h2QDzpQRM6Q5yRG0Idc",
+   "ck": "Santos",
+   "lab": "Santos",
+   "leitos": 700,
+   "ln": "100 de UTI",
+   "porte": "Grande terciário (litoral)",
+   "perf": "O hospital mais antigo do Brasil e o maior da Baixada Santista (~2.500 internações/mês). Carga de cerca de 60 h/semana, com plantões, aulas e pesquisa, sempre com preceptores.",
+   "src": [
+    {
+     "t": "Medway – Santa Casa de Santos",
+     "u": "https://www.medway.com.br/conteudos/residencia-na-santa-casa-de-santos-pelo-sus-sp-historia-numeros-e-estrutura/"
+    },
+    {
+     "t": "Gazeta SP",
+     "u": "https://www.gazetasp.com.br/estilo-de-vida/santa-casa-de-santos-hospital-mais-antigo-do-brasil/"
+    }
+   ],
+   "i": 18,
+   "lat": -23.9445,
+   "lon": -46.336446,
+   "sim": 92.0
+  },
+  {
+   "n": "Hospital Estadual de Vila Alpina",
+   "c": "São Paulo (Vila Alpina)",
+   "v": 4,
+   "a": 0,
+   "f": 5,
+   "q": 188,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJDefjRFFczpQROgNlUN9ZuF0",
+   "ck": "São Paulo",
+   "lab": "Vila Alpina",
+   "leitos": 248,
+   "ln": "",
+   "porte": "Geral secundário (capital)",
+   "perf": "Hospital estadual de porta aberta na Zona Leste, gerido por OSS, com cerca de 15 mil atendimentos/mês. Cursinhos o descrevem como menos tradicional e menos concorrido: muito PS e volume.",
+   "src": [
+    {
+     "t": "Medway – Vila Alpina",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-estadual-da-vila-alpina-pelo-sus-sp/"
+    }
+   ],
+   "i": 19,
+   "lat": -23.5931,
+   "lon": -46.560826,
+   "sim": 88.0
+  },
+  {
+   "n": "Hospital Geral de Itapecerica da Serra",
+   "c": "Itapecerica da Serra",
+   "v": 4,
+   "a": 0,
+   "f": 1,
+   "q": 160,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJrUnlVNasz5QRSuENPidjP9E",
+   "ck": "Itapecerica da Serra",
+   "lab": "Itapecerica",
+   "leitos": null,
+   "ln": "",
+   "porte": "Geral (Grande SP)",
+   "perf": "Hospital estadual gerido pelo Seconci, referência de média e alta complexidade para Itapecerica, Embu-Guaçu, Juquitiba e São Lourenço. Leitos não encontrados.",
+   "src": [
+    {
+     "t": "Saúde Business",
+     "u": "https://www.saudebusiness.com/artigos/secretaria-investe-r-3-milhes-para-ampliar-hospital-em-itapecerica-da-serra/"
+    }
+   ],
+   "i": 20,
+   "lat": -23.7007,
+   "lon": -46.847876,
+   "sim": 85.0
+  },
+  {
+   "n": "Anhembi Morumbi/ISAM – Piracicaba",
+   "c": "Piracicaba",
+   "v": 4,
+   "a": 1,
+   "f": 13,
+   "q": 171,
+   "cut": null,
+   "top": null,
+   "pid": null,
+   "ck": "Piracicaba",
+   "lab": "Piracicaba",
+   "leitos": null,
+   "ln": "programa em rede",
+   "porte": "Universidade (rede)",
+   "perf": "Programa da Universidade Anhembi Morumbi (privada) no campus de Piracicaba. O hospital onde a prática acontece não está claro nas fontes: pergunte antes de escolher.",
+   "src": [
+    {
+     "t": "Portal Hospitais Brasil",
+     "u": "https://portalhospitaisbrasil.com.br/anhembi-morumbi-abre-inscricoes-para-residencia-medica-em-sao-jose-dos-campos-e-piracicaba/"
+    }
+   ],
+   "i": 21,
+   "lat": -22.7121,
+   "lon": -47.657938,
+   "sim": 87.0
+  },
+  {
+   "n": "Hospital Estadual de Sapopemba",
+   "c": "São Paulo (Sapopemba)",
+   "v": 3,
+   "a": 0,
+   "f": 1,
+   "q": 162,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJo-fJCvdnzpQReItP6j0Zpz8",
+   "ck": "São Paulo",
+   "lab": "Sapopemba",
+   "leitos": 250,
+   "ln": "100% SUS",
+   "porte": "Geral (capital)",
+   "perf": "Hospital estadual gerido pelo Seconci, com cerca de 50 mil atendimentos de urgência por ano. Residência pequena (Clínica Médica, GO e Ortopedia).",
+   "src": [
+    {
+     "t": "Medway – Sapopemba",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-estadual-sapopemba/"
+    }
+   ],
+   "i": 22,
+   "lat": -23.6111,
+   "lon": -46.492852,
+   "sim": 87.0
+  },
+  {
+   "n": "Prefeitura de Mauá",
+   "c": "Mauá",
+   "v": 3,
+   "a": 1,
+   "f": 1,
+   "q": 159,
+   "cut": null,
+   "top": null,
+   "pid": null,
+   "ck": "Mauá",
+   "lab": "Mauá",
+   "leitos": 216,
+   "ln": "216 no Hospital Nardini (matéria sem data); ~1.200 internações/mês",
+   "porte": "Rede municipal",
+   "perf": "Residência em rede da prefeitura, com 60 h/semana, passando pelo Hospital Nardini e por outros serviços da cidade. Uma residente descreveu o modelo como uma boa experiência prática.",
+   "src": [
+    {
+     "t": "ABC do ABC – rede-escola de Mauá",
+     "u": "https://www.abcdoabc.com.br/saude-de-maua-avanca-na-formacao-de-rede-escola/"
+    },
+    {
+     "t": "Diário do Grande ABC – Nardini",
+     "u": "https://www.dgabc.com.br/Noticia/4132145/nardini-responde-por-20-de-pacientes-de-outros-municipios"
+    }
+   ],
+   "i": 23,
+   "lat": -23.6727,
+   "lon": -46.450422,
+   "sim": 87.0
+  },
+  {
+   "n": "Hospital Municipal Dr. José de Carvalho Florence",
+   "c": "São José dos Campos",
+   "v": 2,
+   "a": 0,
+   "f": 9,
+   "q": 174,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJE5j7HU9LzJQRxGkVTEp9a8U",
+   "ck": "São José dos Campos",
+   "lab": "S. J. dos Campos",
+   "leitos": null,
+   "ln": "",
+   "porte": "Municipal (interior)",
+   "perf": "Maior unidade de urgência 24 h de São José dos Campos, gerida pela SPDM, em reforma e modernização em 2025 e 2026. Leitos não encontrados.",
+   "src": [
+    {
+     "t": "Prefeitura de SJC",
+     "u": "https://www.sjc.sp.gov.br/noticias/2025/dezembro/22/hm-fecha-2025-com-pacote-de-reformas-e-avancos/"
+    }
+   ],
+   "i": 24,
+   "lat": -23.1803,
+   "lon": -45.854998,
+   "sim": 90.0
+  },
+  {
+   "n": "Hospital Regional de Cotia",
+   "c": "Cotia",
+   "v": 2,
+   "a": 0,
+   "f": 1,
+   "q": 162,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJMXlL1Rupz5QR_pqZwxgbcY4",
+   "ck": "Cotia",
+   "lab": "Cotia",
+   "leitos": 148,
+   "ln": "",
+   "porte": "Médio (Grande SP)",
+   "perf": "Hospital estadual com cerca de 16 mil atendimentos de urgência por ano. Enfermarias coletivas.",
+   "src": [
+    {
+     "t": "Medway – Cotia",
+     "u": "https://www.medway.com.br/conteudos/residencia-medica-no-hospital-regional-de-cotia-pelo-sus-sp/"
+    }
+   ],
+   "i": 25,
+   "lat": -23.6091,
+   "lon": -46.920397,
+   "sim": 68.0
+  },
+  {
+   "n": "Hospital Regional de Ferraz de Vasconcelos",
+   "c": "Ferraz de Vasconcelos",
+   "v": 2,
+   "a": 0,
+   "f": 1,
+   "q": 153,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJCZFa3c16zpQR_F7do3EwgyA",
+   "ck": "Ferraz de Vasconcelos",
+   "lab": "Ferraz",
+   "leitos": 209,
+   "ln": "40 de UTI (20 adulto); matéria sem data",
+   "porte": "Regional (Grande SP)",
+   "perf": "Hospital estadual Dr. Osiris Florindo Coelho, referência secundária e terciária para parte do Alto Tietê.",
+   "src": [
+    {
+     "t": "ABC do ABC – UTI de Ferraz",
+     "u": "https://abcdoabc.com.br/fuabc-assume-gestao-de-uti-no-hospital-geral-de-ferraz-de-vasconcelos/"
+    },
+    {
+     "t": "ABC do ABC, 20 novos leitos de UTI (209 leitos no total)",
+     "u": "https://abcdoabc.com.br/sp-inaugura-20-novos-leitos-de-uti-no-hospital-regional-de-ferraz-de-vasconcelos/"
+    }
+   ],
+   "i": 26,
+   "lat": -23.5382,
+   "lon": -46.358527,
+   "sim": 84.0
+  },
+  {
+   "n": "Hospital Sepaco",
+   "c": "São Paulo (Vila Mariana)",
+   "v": 2,
+   "a": 0,
+   "f": 7,
+   "q": 213,
+   "cut": null,
+   "top": null,
+   "pid": "ChIJWyL62M1bzpQR4CISOc8VMY0",
+   "ck": "São Paulo",
+   "lab": "Vila Mariana",
+   "leitos": null,
+   "ln": "",
+   "porte": "Privado (capital)",
+   "perf": "Hospital e maternidade privado na Vila Mariana, com cerca de mil cirurgias e 400 partos por mês e forte linha materno-infantil. Residência pequena (2 vagas de CM). Leitos não encontrados.",
+   "src": [
+    {
+     "t": "Medicina S/A",
+     "u": "https://medicinasa.com.br/?p=89629"
+    }
+   ],
+   "i": 27,
+   "lat": -23.5951,
+   "lon": -46.627826,
+   "sim": 91.0
+  }
+ ],
+ "cidades": {
+  "São Paulo": {
+   "idh": 0.805,
+   "rk": 15,
+   "rent": 66.16,
+   "src": "f",
+   "sale": null,
+   "est": null
+  },
+  "Catanduva": {
+   "idh": 0.785,
+   "rk": 50,
+   "rent": null,
+   "src": null,
+   "sale": null,
+   "est": null
+  },
+  "Bauru": {
+   "idh": 0.801,
+   "rk": 20,
+   "rent": null,
+   "src": null,
+   "sale": 5333,
+   "est": 32.0
+  },
+  "Franca": {
+   "idh": 0.78,
+   "rk": 66,
+   "rent": null,
+   "src": null,
+   "sale": 4765,
+   "est": 28.6
+  },
+  "Santos": {
+   "idh": 0.84,
+   "rk": 3,
+   "rent": 60.69,
+   "src": "f",
+   "sale": 9337,
+   "est": null
+  },
+  "Barretos": {
+   "idh": 0.789,
+   "rk": 38,
+   "rent": null,
+   "src": null,
+   "sale": 5833,
+   "est": 35.0
+  },
+  "Guarulhos": {
+   "idh": 0.763,
+   "rk": 145,
+   "rent": 42.82,
+   "src": "f",
+   "sale": 7054,
+   "est": null
+  },
+  "Carapicuíba": {
+   "idh": 0.749,
+   "rk": 236,
+   "rent": null,
+   "src": null,
+   "sale": 5917,
+   "est": 35.5
+  },
+  "Osasco": {
+   "idh": 0.776,
+   "rk": 83,
+   "rent": null,
+   "src": null,
+   "sale": 7851,
+   "est": 47.1
+  },
+  "São José dos Campos": {
+   "idh": 0.807,
+   "rk": 12,
+   "rent": 49.37,
+   "src": "f",
+   "sale": 9167,
+   "est": null
+  },
+  "Mogi das Cruzes": {
+   "idh": 0.783,
+   "rk": 60,
+   "rent": null,
+   "src": null,
+   "sale": 7311,
+   "est": 43.9
+  },
+  "Jaú": {
+   "idh": 0.778,
+   "rk": 75,
+   "rent": null,
+   "src": null,
+   "sale": 7333,
+   "est": 44.0
+  },
+  "Itapecerica da Serra": {
+   "idh": 0.742,
+   "rk": 290,
+   "rent": null,
+   "src": null,
+   "sale": 5114,
+   "est": 30.7
+  },
+  "Piracicaba": {
+   "idh": 0.785,
+   "rk": 50,
+   "rent": 31.2,
+   "src": "c",
+   "sale": 4857,
+   "est": null
+  },
+  "Mauá": {
+   "idh": 0.766,
+   "rk": 131,
+   "rent": null,
+   "src": null,
+   "sale": 6180,
+   "est": 37.1
+  },
+  "Cotia": {
+   "idh": 0.78,
+   "rk": 66,
+   "rent": null,
+   "src": null,
+   "sale": 4824,
+   "est": 28.9
+  },
+  "Ferraz de Vasconcelos": {
+   "idh": 0.738,
+   "rk": 321,
+   "rent": null,
+   "src": null,
+   "sale": 5283,
+   "est": 31.7
+  }
+ },
+ "legenda_campos": {
+  "n": "nome",
+  "c": "cidade (bairro)",
+  "v": "vagas CM 2027",
+  "lat/lon": "coordenadas",
+  "a": "1 = localização aproximada",
+  "f": "nº de candidatos com o hospital em 1ª opção (17/12)",
+  "q": "nº com o hospital em qualquer opção",
+  "sim": "nota mínima simulada (1ª chamada)",
+  "cut/top": "notas de corte 2026 (última chamada/1ª chamada), quando conhecidas",
+  "pid": "Google place id",
+  "ck": "cidade",
+  "lab": "rótulo do bairro/cidade",
+  "leitos": "nº de leitos",
+  "ln": "nota sobre leitos",
+  "porte": "porte",
+  "perf": "perfil da residência",
+  "src": "fontes",
+  "i": "id do hospital (usado em candidatos.json)",
+  "cidades.idh": "IDH-M",
+  "cidades.rk": "posição no IDH estadual",
+  "cidades.rent": "aluguel médio R$/m²",
+  "cidades.src": "f=FipeZap; c=Corrida dos Bairros; e=estimativa 0,6% do preço de venda"
+ }
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residência de Clínica Médica · SUS-SP 2027</title>
+<meta name="description" content="Mapa, tabela, relatos de residentes e calculadora de posição dos hospitais com vagas de Clínica Médica na seleção de residência médica SUS-SP 2027. Levantamento não oficial.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Residência de Clínica Médica no SUS-SP 2027</h1>
+    <p class="lede">Levantamento não oficial, com dados de 17/12/2026 (notas da calculadora atualizadas em 18/12). Os 28 hospitais com vagas de Clínica Médica (CM): onde ficam, quanto custa morar na cidade, o que dizem os residentes e onde você ficaria com a sua nota.</p>
+    <p class="legend" id="legenda">
+      Cores: <span class="chip g-azul"><i></i>azul</span> grandes e mais concorridos (18 vagas ou mais, o BP e a Santa Casa de Santos),
+      <span class="chip g-amarelo"><i></i>amarelo</span> médios (6 a 17 vagas) e
+      <span class="chip g-vermelho"><i></i>vermelho</span> pequenos (menos de 6 vagas).
+    </p>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Seções do site">
+  <div class="wrap tabs-in">
+    <a href="#mapa" data-tab="mapa">Mapa</a>
+    <a href="#hospitais" data-tab="hospitais">Tabela</a>
+    <a href="#relatos" data-tab="relatos">Relatos</a>
+    <a href="#posicao" data-tab="posicao">Minha posição</a>
+  </div>
+</nav>
+
+<div id="aviso" class="aviso" role="alert" hidden></div>
+
+<main class="wrap">
+
+  <!-- ============ MAPA ============ -->
+  <section id="tab-mapa" class="tab" hidden>
+    <div class="barra-mapa">
+      <div class="stats" id="stats" aria-live="polite">
+        <div><b id="st-h">–</b><span>hospitais</span></div>
+        <div><b id="st-v">–</b><span>vagas de CM</span></div>
+        <div><b id="st-c">–</b><span>cidades</span></div>
+      </div>
+      <p class="leg" aria-label="Legenda dos pinos">
+        <span class="chip g-azul"><i></i>Azul: grandes</span>
+        <span class="chip g-amarelo"><i></i>Amarelo: médios</span>
+        <span class="chip g-vermelho"><i></i>Vermelho: pequenos</span>
+      </p>
+    </div>
+    <div class="mapa-layout">
+      <div class="mapa-box">
+        <div id="map" aria-label="Mapa dos hospitais"></div>
+        <div class="map-btns">
+          <button type="button" id="btn-sp" class="map-btn">Grande SP</button>
+          <button type="button" id="btn-estado" class="map-btn">Estado todo</button>
+          <button type="button" id="btn-base" class="map-btn">Ver mapa de ruas</button>
+        </div>
+        <p id="map-dica" class="map-dica" hidden></p>
+      </div>
+
+      <aside id="ficha" class="ficha" hidden tabindex="-1" role="region" aria-label="Ficha do hospital"></aside>
+
+      <aside class="painel">
+        <div id="painel-lista">
+          <h2>Filtros</h2>
+          <div class="filtros">
+            <label>Vagas mínimas
+              <select id="f-vagas">
+                <option value="0">Qualquer</option><option value="5">5 ou mais</option>
+                <option value="10">10 ou mais</option><option value="20">20 ou mais</option>
+              </select>
+            </label>
+            <label>IDH-M mínimo da cidade
+              <select id="f-idh">
+                <option value="0">Qualquer</option><option value="0.76">0,760 ou mais</option>
+                <option value="0.78">0,780 ou mais</option><option value="0.8">0,800 ou mais</option>
+              </select>
+            </label>
+            <label>Procura
+              <select id="f-procura">
+                <option value="">Qualquer</option><option value="am">Alta ou média</option>
+                <option value="baixa">Baixa</option>
+              </select>
+            </label>
+            <label>Aluguel máximo (R$/m²)
+              <select id="f-aluguel">
+                <option value="0">Qualquer</option><option value="35">Até R$ 35</option>
+                <option value="45">Até R$ 45</option><option value="55">Até R$ 55</option>
+              </select>
+            </label>
+            <label class="full">Ordenar por
+              <select id="f-ordem">
+                <option value="vagas">Vagas</option><option value="leitos">Leitos</option>
+                <option value="procura">Procura</option><option value="nome">Nome</option>
+              </select>
+            </label>
+          </div>
+          <p class="hint hint-filtro"><span id="f-hint"></span> <button type="button" id="f-limpar" class="link" hidden>Limpar filtros</button></p>
+          <div class="tabela-mini-wrap">
+            <table class="mini" id="mini">
+              <thead><tr><th>Hospital</th><th class="num">Vagas</th><th class="num">Procura</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ TABELA ============ -->
+  <section id="tab-hospitais" class="tab" hidden>
+    <h2>Tabela de hospitais</h2>
+    <p class="sub">Agrupados pela cor. “Procura” compara os candidatos que puseram o hospital em 1ª opção com as vagas: <b>alta</b> (3 ou mais por vaga), <b>média</b> (de 1 a menos de 3) e <b>baixa</b> (menos de 1). “Como é a residência” é lido do perfil de cada hospital.</p>
+    <div id="tabela-hosp"></div>
+  </section>
+
+  <!-- ============ RELATOS ============ -->
+  <section id="tab-relatos" class="tab" hidden>
+    <h2>Relatos de residentes</h2>
+    <p class="sub">Um relato por hospital, escrito a partir do que residentes contaram. Seções sem informação não aparecem. O dia a dia (R1, R2, plantões, horários) fica recolhido em cada cartão.</p>
+    <nav class="indice" id="relatos-indice" aria-label="Índice dos relatos"></nav>
+    <div id="relatos-lista"></div>
+    <div id="relatos-faltam" class="faltam"></div>
+  </section>
+
+  <!-- ============ CALCULADORA ============ -->
+  <section id="tab-posicao" class="tab" hidden>
+    <h2>Minha posição</h2>
+    <p class="sub">Informe a sua nota e veja onde você ficaria na 1ª chamada, com base nas notas lançadas por outros candidatos. <b>Nada é guardado nem enviado:</b> o cálculo acontece no seu navegador.</p>
+
+    <form class="calc" id="calc" onsubmit="return false" autocomplete="off">
+      <div class="calc-grid">
+        <label>Sua nota (0 a 100)
+          <input type="number" id="c-nota" inputmode="decimal" min="0" max="100" step="0.1" placeholder="ex.: 92,5">
+        </label>
+        <fieldset class="acertos">
+          <legend>Acertos por área (opcional, de 0 a 20)</legend>
+          <label>CM <input type="number" inputmode="numeric" min="0" max="20" step="1" data-ac="0"></label>
+          <label>Cirurgia <input type="number" inputmode="numeric" min="0" max="20" step="1" data-ac="1"></label>
+          <label>Pediatria <input type="number" inputmode="numeric" min="0" max="20" step="1" data-ac="2"></label>
+          <label>GO <input type="number" inputmode="numeric" min="0" max="20" step="1" data-ac="3"></label>
+          <label>Preventiva <input type="number" inputmode="numeric" min="0" max="20" step="1" data-ac="4"></label>
+          <p class="hint">Servem para o desempate do edital (item 13.1.1), quando outra pessoa tem a mesma nota que você. Se preencher, use as cinco áreas.</p>
+        </fieldset>
+      </div>
+
+      <label class="check"><input type="checkbox" id="c-assume"> Contar só quem disse que vai assumir</label>
+
+      <details class="lista-box" id="lista-box">
+        <summary>Sua lista de hospitais em ordem de preferência <span class="opc">(opcional)</span></summary>
+        <div class="lista-add">
+          <select id="c-add" aria-label="Hospital a adicionar"></select>
+          <div class="lista-btns">
+            <button type="button" id="c-add-btn" class="btn">Adicionar</button>
+            <button type="button" id="c-clear-btn" class="btn ghost">Limpar lista</button>
+          </div>
+        </div>
+        <ol id="c-lista" class="minha-lista"></ol>
+        <p class="hint">Arraste os itens ou use as setas para pôr em ordem de preferência.</p>
+      </details>
+
+      <div class="calc-rodape">
+        <p id="c-linha" class="linha-resumo" role="status"></p>
+        <div class="calc-acoes">
+          <button type="button" id="c-ver" class="btn" hidden>Ver resultado</button>
+          <button type="button" id="c-limpar" class="btn ghost">Limpar tudo</button>
+        </div>
+      </div>
+    </form>
+
+    <div id="c-result"></div>
+
+    <div class="notas" id="c-notas">
+      <h3>Como ler este resultado</h3>
+      <ul>
+        <li>Só cerca de 1 em cada 4 inscritos lançou a nota, e quem lança tende a ter nota maior. Na prova real, é provável que haja mais gente à sua frente do que aqui.</li>
+        <li>As vagas de PcD não estão separadas.</li>
+        <li>Quem está “aguardando” pode sair nas próximas chamadas.</li>
+        <li>É um cenário de 1ª chamada. Os dados dos hospitais são de 17/12/2026 e as notas da calculadora, de 18/12/2026.</li>
+        <li>O desempate por idade não entra, porque não há data de nascimento nos dados. Notas iguais sem acertos por área aparecem como “empatado sem dados”.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Levantamento não oficial</b>, sem vínculo com a Vunesp, a SES-SP ou os hospitais. Confira sempre o edital.</p>
+    <p><b>Fontes:</b> Ranking Aberto SUS-SP 2027 e planilha colaborativa (notas lançadas até 18/12/2026); edital SUS-SP 2027 (Vunesp); IBGE/PNUD para o IDH-M; FipeZap e A Corrida dos Bairros para os aluguéis; as fontes de cada hospital estão na ficha dele, no mapa. Mapa: Leaflet, Esri World Imagery e © OpenStreetMap contributors.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
